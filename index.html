@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Anurita J - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/port.png">
+</head>
+
+<body>
+
+    <!-- Floating Violet Glow Background -->
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+    <div class="glow g3"></div>
+
+    <!-- Smooth Scroll -->
+    <script>
+        document.documentElement.style.scrollBehavior = "smooth";
+    </script>
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+        <h1 class="fade-up">Hi, I'm <span class="violet">Anurita J</span></h1>
+        <p class="fade-up delay1">Front-end Developer • B.Sc Information Technology</p>
+
+        <a href="resume.pdf" download class="resume-btn fade-up delay2">
+            Download Resume
+        </a>
+    </section>
+
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#internships">Internships</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <span class="nav-indicator"></span>
+    </nav>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="card">
+        <h2>About Me</h2>
+        <p style="text-align: justify;">
+            passionate BSc graduate with strong interests in frontend and software development. Skilled in web
+            development, problem-solving, and building user-friendly applications. I focus on applying my technical
+            abilities,
+            collaborating with teams, and I’m a fast learner excited to gain hands-on experience and make meaningful
+            contributions to the tech industry.
+
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-box">
+                <h3>Programming Languages</h3>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Java</span>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <h3>Web Technologies</h3>
+                <div class="tags">
+                    <span>HTML5</span>
+                    <span>CSS</span>
+                    <span>PHP</span>
+                    <span>SQL</span>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <h3>Tools & Frameworks</h3>
+                <div class="tags">
+                    <span>.NET</span>
+                    <span>Android Studio</span>
+                    <span>IoT</span>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <h3>Soft Skills</h3>
+                <div class="tags">
+                    <span>Communication</span>
+                    <span>Teamwork</span>
+                    <span>Time Management</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="card">
+        <h2>Education</h2>
+
+        <article>
+            <h3>Lady Doak College</h3>
+            <p>B.Sc Information Technology • OGP: 7.8 (2022–2025)</p>
+        </article> <br>
+
+        <article>
+            <h3>YWCA Matric Hr Sec School</h3>
+            <p>HSC – Bio-Maths • 84.6% (2021–2022)</p>
+        </article>
+    </section>
+
+    <!-- INTERNSHIPS -->
+    <section id="internships" class="card">
+        <h2>Internships</h2>
+
+        <article>
+            <h3>Python with Data Science – Gateway Software Solutions</h3>
+            <p>Worked on weather prediction using ML & data preprocessing.</p>
+        </article><br>
+
+        <article>
+            <h3>Introduction to AI – Teachnook</h3>
+            <p>Built sentiment analysis chatbot using Python.</p>
+        </article>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card">
+        <h2>Projects</h2>
+
+        <div class="project-grid">
+
+            <article>
+                <h3>Automatic Soil Detection – IoT</h3>
+                <p>Automated plant watering system using sensors.</p>
+            </article>
+
+            <article>
+                <h3>Coffee Ordering App – ASP.NET</h3>
+                <p>Cart-enabled web ordering system.</p>
+            </article>
+
+            <article>
+                <h3>Weather Prediction – Python</h3>
+                <p>ML model predicting season from temperature.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+
+        <ul>
+            <li>Phone: <a href="tel:+919150705524">91507 05524</a></li>
+            <li>Email: <a href="mailto:anuritajp@gmail.com">anuritajp@gmail.com</a></li>
+            <li>Location: Madurai, Tamil Nadu</li>
+        </ul>
+    </section>
+
+
+    <footer>
+        © 2025 Anurita J — All Rights Reserved.
+    </footer>
+
+
+    <!-- JS FOR NAVBAR INDICATOR -->
+    <script>
+        const indicator = document.querySelector(".nav-indicator");
+        const items = document.querySelectorAll(".navbar a");
+
+        function handleIndicator(el) {
+            indicator.style.width = `${el.offsetWidth}px`;
+            indicator.style.left = `${el.offsetLeft}px`;
+        }
+
+        items.forEach((item) => {
+            item.addEventListener("mouseover", (e) => {
+                handleIndicator(e.target);
+            });
+        });
+    </script>
+
+</body>
+
+</html>
